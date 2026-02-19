@@ -1,0 +1,19 @@
+# Eclipse files
+.settings/
+.project
+.classpath
+
+# Compiled files
+bin/
+*.class
+
+# Jar & exe files
+*.jar
+*.exe
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
